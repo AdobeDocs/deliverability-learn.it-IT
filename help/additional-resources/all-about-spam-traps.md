@@ -8,12 +8,12 @@ team: ACS
 exl-id: 45cdcda0-70e4-47f4-8713-a834500e7881
 TQID: https://experienceleague.adobe.com/NsX4YXwncyoIMoPbzNY2YA0bwTmOccNt19GaBFVT4qk
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: c5f60233-d5ea-4453-a799-0ad258b4d399
     internal-label: Database
@@ -27,13 +27,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 442
+source-wordcount: '442'
 ht-degree: 1%
-
 ---
-
 # Tutto sulle trappole anti-spam
 
 Una [trappola spam](/help/metrics/spam-traps.md) è un indirizzo valido, senza messaggio di errore quando le e-mail vengono inviate a. Una trappola spam ha una missione principale: identificare spammer o mittenti senza processo di igiene dei dati.
@@ -61,13 +59,13 @@ Il database degli indirizzi e-mail contiene una trappola spam, come potrebbe ess
 Questi pochi punti consentono di controllare i processi:
 
 * Disfunzione di raccolta:
-   * Da dove provengono gli indirizzi e-mail? Quante origini vengono utilizzate per raccogliere questi indirizzi? È in grado di identificarli? Interno/registrazione?
-   * Il sistema di consenso funziona correttamente?
-   * Hai controllato i domini e l’alias dei tuoi indirizzi? Fallo con il tavolo qui sotto!
+  * Da dove provengono gli indirizzi e-mail? Quante origini vengono utilizzate per raccogliere questi indirizzi? È in grado di identificarli? Interno/registrazione?
+  * Il sistema di consenso funziona correttamente?
+  * Hai controllato i domini e l’alias dei tuoi indirizzi? Fallo con il tavolo qui sotto!
 * Processo di igiene del database:
-   * Qual è il processo relativo agli indirizzi inattivi negli ultimi 12 mesi?
-   * Stai elaborando una quarantena sui mancati recapiti non permanenti come &quot;utente inattivo&quot;?
-   * Quando è stata l&#39;ultima volta che si è occupato del database e si è tentato di ripulirlo? Fallo regolarmente.
+  * Qual è il processo relativo agli indirizzi inattivi negli ultimi 12 mesi?
+  * Stai elaborando una quarantena sui mancati recapiti non permanenti come &quot;utente inattivo&quot;?
+  * Quando è stata l&#39;ultima volta che si è occupato del database e si è tentato di ripulirlo? Fallo regolarmente.
 
 ## Alias e domini da evitare
 

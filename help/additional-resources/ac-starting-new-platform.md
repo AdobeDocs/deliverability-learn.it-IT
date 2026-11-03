@@ -8,12 +8,12 @@ team: ACS
 exl-id: 6c9ade01-3052-4311-af80-888294820024
 TQID: https://experienceleague.adobe.com/cQa5nOTSJwxDGX-QkXGez5dpm5N-8I7QZ-LsEW0FRLo
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 666
+source-wordcount: '668'
 ht-degree: 9%
-
 ---
-
 # Avvio di una nuova piattaforma {#starting-new-platform}
 
 Mantenere la reputazione del dominio e dell’indirizzo IP è essenziale durante la configurazione di una nuova piattaforma da utilizzare con Adobe Campaign.
@@ -70,9 +68,9 @@ Di seguito sono elencati i principi principali da seguire per l’avvio di una n
 * Se si dispone di queste informazioni, **importare indirizzi non validi nella tabella di quarantena**.
 L’avvio di una piattaforma si verifica spesso quando si utilizza per la prima volta un elenco di indirizzi che potrebbero non essere completamente qualificati. Se invii a indirizzi non validi o a indirizzi honeypot, questo contribuirà a ridurre la reputazione della piattaforma.
 
-   * Se disponi di un elenco di indirizzi non validi, è nel tuo interesse importarlo nella tabella di quarantena prima di inviarlo per la prima volta. La tabella di quarantena è disponibile tramite i menu **[!UICONTROL Administration > Campaign Management > Non deliverables Management > Non deliverables and addresses]** (Campaign Classic) e **[!UICONTROL Administration > Channels > Quarantines > Addresses]** (Campaign Standard).
+  * Se disponi di un elenco di indirizzi non validi, è nel tuo interesse importarlo nella tabella di quarantena prima di inviarlo per la prima volta. La tabella di quarantena è disponibile tramite i menu **[!UICONTROL Administration > Campaign Management > Non deliverables Management > Non deliverables and addresses]** (Campaign Classic) e **[!UICONTROL Administration > Channels > Quarantines > Addresses]** (Campaign Standard).
 
-   * Se, tuttavia, si desidera riqualificare gli indirizzi non validi, è di gran lunga preferibile farlo una volta che la reputazione della piattaforma è stabilita e bit per bit al fine di &quot;diluire&quot; l&#39;uso di indirizzi non validi nel tempo.
+  * Se, tuttavia, si desidera riqualificare gli indirizzi non validi, è di gran lunga preferibile farlo una volta che la reputazione della piattaforma è stabilita e bit per bit al fine di &quot;diluire&quot; l&#39;uso di indirizzi non validi nel tempo.
 
 * **Limitare la velocità effettiva** limitando il numero di mtachild. Per ulteriori informazioni sulla regolazione di tali impostazioni tecniche, contatta il tuo amministratore Adobe Campaign.
 
@@ -92,11 +90,11 @@ Per ulteriori informazioni sui principi elencati sopra e sulla loro implementazi
 
 * [Ottimizzare la consegna tramite quarantena](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/understanding-quarantine-management.html#optimizing-your-delivery-through-quarantines)
 * [Identificare gli indirizzi messi in quarantena per l’intera piattaforma](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/understanding-quarantine-management.html#identifying-quarantined-addresses-for-the-entire-platform)
-* [Invio in più ondate](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html?lang=it#sending-using-multiple-waves)
+* [Invio in più ondate](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html#sending-using-multiple-waves)
 * [Monitoraggio della consegna](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/monitoring-deliveries/about-delivery-monitoring.html?lang=it#sending-messages)
 
 **Adobe Campaign Standard**
 
-* [Ottimizzare la consegna tramite quarantena](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=it#optimizing-your-delivery-through-quarantines)
-* [Identificare gli indirizzi messi in quarantena per l’intera piattaforma](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html?lang=it)
+* [Ottimizzare la consegna tramite quarantena](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html#optimizing-your-delivery-through-quarantines)
+* [Identificare gli indirizzi messi in quarantena per l’intera piattaforma](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/understanding-quarantine-management.html)
 * [Monitoraggio di una consegna](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/monitoring-messages/monitoring-a-delivery.html?lang=it)

@@ -10,12 +10,12 @@ team: ACS
 exl-id: ffacc1b1-bf3f-466e-9a1d-63aad4d2ec45
 TQID: https://experienceleague.adobe.com/qandgsfuAA4E9uHfZ0jrgpkjs-kt9Izs8k-HvtgDF7A
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -36,13 +36,11 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 495
+source-wordcount: '495'
 ht-degree: 100%
-
 ---
-
 # Trappole spam
 
 Le trappole spam servono per aiutare a identificare le e-mail da parte di mittenti fraudolenti o che non seguono le procedure consigliate per le e-mail. L’indirizzo e-mail della trappola spam generalmente non è reso pubblico ed è quasi impossibile da identificare. Consegnare e-mail a trappole spam può influenzare la tua reputazione in modo più o meno grave a seconda del tipo di trappola e dell’ISP. Ulteriori informazioni sui diversi tipi di trappole spam sono disponibile nelle sezioni seguenti.

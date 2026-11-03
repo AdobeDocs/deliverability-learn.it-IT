@@ -12,12 +12,12 @@ team: ACS
 exl-id: 5a36b821-bcec-4c4f-ae7e-a697df1bb56d
 TQID: https://experienceleague.adobe.com/n9Vw-9SRtvqrwlohQOu07-u8ZlR5vY7kbexQlMemTk0
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Email marketing
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 962
+source-wordcount: '962'
 ht-degree: 2%
-
 ---
-
 # Coinvolgimento
 
 Il coinvolgimento è diventato il singolo fattore più importante che influisce sulle decisioni di posizionamento della casella in entrata. Nel corso degli anni, gli ISP hanno spostato la loro attenzione dai filtri relativi ai contenuti a un modello comportamentale, affidandosi in larga misura ad azioni di coinvolgimento positive e negative. Il coinvolgimento positivo include principalmente aperture, clic, inoltri e risposte. Il coinvolgimento negativo include l’eliminazione senza aprire, ignorare, annullare l’abbonamento e contrassegnare come spam. La ricezione di autorizzazioni esplicite è la base del coinvolgimento positivo delle e-mail. Una volta che un marchio ha ottenuto l’autorizzazione, tale relazione dovrebbe essere alimentata misurando e soddisfacendo regolarmente le aspettative dei clienti attraverso la frequenza e il contenuto.
@@ -91,13 +89,13 @@ Un&#39;ultima parte fondamentale della strategia di risposta è che se hai un in
 
 **Adobe Campaign Classic**
 
-* [Definire il pubblico adatto](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/delivery-bestpractices/define-the-right-audience.html?lang=it#communication-channels)
-* [Regole di pressione](https://experienceleague.adobe.com/docs/campaign-classic/using/orchestrating-campaigns/campaign-optimization/pressure-rules.html?lang=it)
+* [Definire il pubblico adatto](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/delivery-bestpractices/define-the-right-audience.html#communication-channels)
+* [Regole di pressione](https://experienceleague.adobe.com/docs/campaign-classic/using/orchestrating-campaigns/campaign-optimization/pressure-rules.html)
 
 **Adobe Campaign Standard**
 
-* [Definire il pubblico adatto](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/delivery-bestpractices/define-the-right-audience.html?lang=it)
-* [Regole di affaticamento](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/working-with-typology-rules/fatigue-rules.html?lang=it)
+* [Definire il pubblico adatto](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/delivery-bestpractices/define-the-right-audience.html)
+* [Regole di affaticamento](https://experienceleague.adobe.com/docs/campaign-standard/using/testing-and-sending/working-with-typology-rules/fatigue-rules.html)
 
 ## Risorse aggiuntive
 

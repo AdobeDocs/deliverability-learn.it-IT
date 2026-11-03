@@ -10,12 +10,12 @@ team: ACS
 exl-id: 6338eb67-3efd-476e-8b26-97bbb6a1d35f
 TQID: https://experienceleague.adobe.com/0Gly4dAgTpfrmnFD3N-RphZf9vmctJ57fMi1hSmfMTg
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: ea90ebee-5c84-42d9-8b21-006bdabc95a3
     internal-label: Reporting
@@ -32,13 +32,11 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 527
+source-wordcount: '527'
 ht-degree: 100%
-
 ---
-
 # E-mail non consegnate
 
 Le e-mail non consegnate sono il risultato di un tentativo e di un errore di consegna in cui l’ISP (fornitore di servizi Internet) genera messaggi di errore. La gestione delle e-mail non consegnate è una parte fondamentale dell’igiene degli elenchi. Quando una data e-mail non viene consegnate diverse volte di fila, questo processo la contrassegna per l’eliminazione. Il numero e il tipo di e-mail non consegnate necessari per attivare l’eliminazione variano da sistema a sistema. Questo processo impedisce ai sistemi di continuare a inviare messaggi a indirizzi e-mail non validi. Le e-mail non consegnate sono uno dei dati chiave utilizzati dagli ISP per determinare la reputazione dell’IP. È molto importante tenere d’occhio questa metrica. Le classificazioni “Consegnato” e “Non consegnato” sono probabilmente il modo più comune per misurare la consegna dei messaggi di marketing: più alta è la percentuale di messaggi consegnati, meglio è.

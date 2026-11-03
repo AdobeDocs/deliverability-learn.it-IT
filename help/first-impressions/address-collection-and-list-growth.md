@@ -10,10 +10,10 @@ team: TM
 exl-id: 350950dc-4703-402a-8e22-3862f4e21d52
 TQID: https://experienceleague.adobe.com/Pq8XpNwqzMbxggauciqILSUqX6BT4OCiDffc7ZgDhWc
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
 feature_v2:
@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 7fbfe34d5576041c8b595fc4b3f7dc596a4263fb
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
 source-wordcount: '1670'
 ht-degree: 5%
@@ -104,10 +104,10 @@ Esistono molti altri modi per raccogliere gli indirizzi, ciascuno con le proprie
 **Acquista o noleggia un elenco**
 Ci sono molti tipi di indirizzi e-mail là fuori. E-mail primaria, e-mail aziendali, e-mail scolastiche, e-mail secondarie ed e-mail inattive per citarne alcune. I tipi di indirizzi raccolti e condivisi tramite elenchi acquistati o noleggiati sono raramente account e-mail primari, che sono dove si verifica quasi tutta l&#39;attività di coinvolgimento e acquisto.
 
-Se sei fortunato, ottieni account secondari, dove le persone cercano offerte quando sono pronte per fare acquisti per qualcosa. Questo di solito si traduce in bassi livelli di coinvolgimento, se ce ne sono. Se non sei fortunato, l’elenco è pieno di e-mail inattive, che ora potrebbero essere trappole spam. Spesso si ottengono una combinazione di e-mail secondarie e inattive. In generale, la qualità di questi tipi di elenchi fa più male che bene a un programma e-mail. Questa pratica non è consentita dai [Criteri di utilizzo accettabili di Adobe Campaign](https://www.adobe.com/it/legal/terms/aup.html).
+Se sei fortunato, ottieni account secondari, dove le persone cercano offerte quando sono pronte per fare acquisti per qualcosa. Questo di solito si traduce in bassi livelli di coinvolgimento, se ce ne sono. Se non sei fortunato, l’elenco è pieno di e-mail inattive, che ora potrebbero essere trappole spam. Spesso si ottengono una combinazione di e-mail secondarie e inattive. In generale, la qualità di questi tipi di elenchi fa più male che bene a un programma e-mail. Questa pratica non è consentita dai [Criteri di utilizzo accettabili di Adobe Campaign](https://www.adobe.com/legal/terms/aup.html).
 
 **Elenchi aggiunti**
-Si tratta di clienti che hanno scelto di interagire con il tuo marchio, il che è fantastico. Ma hanno scelto di impegnarsi attraverso un metodo diverso dalle e-mail (in-store, social media, ecc.). Non sono stati in grado di ricevere un’e-mail non richiesta da te e potrebbero anche essere preoccupati di come hai ottenuto il loro indirizzo e-mail poiché non l’hanno fornito. Questo metodo rischia di trasformare un cliente, o potenziale cliente, che si è impegnato con il tuo marchio in un detrattore che non si fida più del tuo marchio e va invece alla tua concorrenza. Questa pratica non è consentita dai [Criteri di utilizzo accettabili di Adobe Campaign](https://www.adobe.com/it/legal/terms/aup.html).
+Si tratta di clienti che hanno scelto di interagire con il tuo marchio, il che è fantastico. Ma hanno scelto di impegnarsi attraverso un metodo diverso dalle e-mail (in-store, social media, ecc.). Non sono stati in grado di ricevere un’e-mail non richiesta da te e potrebbero anche essere preoccupati di come hai ottenuto il loro indirizzo e-mail poiché non l’hanno fornito. Questo metodo rischia di trasformare un cliente, o potenziale cliente, che si è impegnato con il tuo marchio in un detrattore che non si fida più del tuo marchio e va invece alla tua concorrenza. Questa pratica non è consentita dai [Criteri di utilizzo accettabili di Adobe Campaign](https://www.adobe.com/legal/terms/aup.html).
 
 **Fiera o altra raccolta eventi**
 Raccogliere gli indirizzi in uno stand o tramite un altro funzionario, metodo chiaramente contrassegnato può essere utile. Il rischio è che molti eventi come questo raccolgano tutti gli indirizzi e li distribuiscano tramite il promotore o l&#39;host dell&#39;evento. Ciò significa che i proprietari di questi indirizzi e-mail non hanno mai richiesto di ricevere e-mail dal tuo marchio. È probabile che questi abbonati si lamentino e contrassegnino la tua e-mail come spam, e potrebbero non aver fornito informazioni di contatto accurate.

@@ -12,12 +12,12 @@ team: ACS
 exl-id: 1bc56061-0c64-4033-b49c-66618916bca6
 TQID: https://experienceleague.adobe.com/piIfp9yQkAa1F1bkO9zM7PcOConZhTrwARo4Y8wtMsQ
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: e64968b2-4ee5-47f9-8cae-0588f184b9eb
     internal-label: Programs
@@ -31,13 +31,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 600
+source-wordcount: '600'
 ht-degree: 1%
-
 ---
-
 # Volume
 
 Il volume di posta che stai inviando è fondamentale per stabilire una reputazione positiva. Mettetevi nei panni di un ISP — se cominciate a vedere una tonnellata di traffico proveniente da qualcuno che non conoscete, sarebbe allarmante. L’invio immediato di grandi volumi di posta è rischioso ed è sicuro di causare problemi di reputazione che sono spesso difficili da risolvere. Può essere frustrante, dispendioso in termini di tempo e costi tirarsi fuori da una cattiva reputazione e risolvere i problemi di massa e blocco derivanti dall’invio troppo presto.
@@ -54,7 +52,7 @@ Di seguito è riportato un elenco di suggerimenti per una transizione fluida:
 * **Monitora l&#39;account di posta elettronica di risposta**. Utilizzare noreply@xyz.com o non rispondere è una cattiva esperienza per il cliente.
 * Gli indirizzi inattivi possono avere un impatto negativo sul recapito messaggi. **Riattiva e riautorizza la tua piattaforma corrente**, non i tuoi nuovi IP.
 * **Domini**: utilizza un dominio di invio che è un sottodominio del dominio effettivo della tua azienda
-   * Ad esempio, se il dominio dell&#39;azienda è xyz.com, email.xyz.com fornisce maggiore credibilità agli ISP rispetto a xyzemail.com
+  * Ad esempio, se il dominio dell&#39;azienda è xyz.com, email.xyz.com fornisce maggiore credibilità agli ISP rispetto a xyzemail.com
 * **Trasparenza**: i dettagli di registrazione per il dominio e-mail devono essere disponibili pubblicamente e non devono essere privati.
 
 In molte circostanze, la posta transazionale non segue il tradizionale approccio di riscaldamento promozionale. È ovviamente difficile controllare il volume nella posta transazionale a causa della sua natura, in quanto in genere richiede un’interazione dell’utente per attivare il contatto con l’e-mail. In alcuni casi, la posta transazionale può essere semplicemente trasferita senza un piano formale. In altri casi, potrebbe essere meglio effettuare la transizione di ciascun tipo di messaggio nel tempo per aumentare lentamente il volume. Ad esempio, potrebbe essere utile effettuare la transizione nel modo seguente:
@@ -69,10 +67,10 @@ In molte circostanze, la posta transazionale non segue il tradizionale approccio
 **Campaign**
 
 * Ulteriori informazioni sulla gestione del recapito messaggi all&#39;avvio di una nuova piattaforma con Adobe Campaign in [questa sezione](/help/additional-resources/ac-starting-new-platform.md).
-* Scopri come inviare in più ondate con Adobe Campaign Classic in [questa sezione](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html?lang=it#sending-using-multiple-waves).
+* Scopri come inviare in più ondate con Adobe Campaign Classic in [questa sezione](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/key-steps-when-creating-a-delivery/steps-sending-the-delivery.html#sending-using-multiple-waves).
 * Scopri come delegare completamente un sottodominio a Adobe Campaign Classic o Standard in [questa sezione](/help/additional-resources/ac-domain-name-setup.md).
-* [Pannello di controllo Campaign: delega completa dei sottodomini (tutorial)](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html?lang=it) - *Scopri come delegare completamente un sottodominio a Adobe Campaign Classic.*
-* [Pannello di controllo Campaign: delega completa dei sottodomini (tutorial)](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html?lang=it) - *Scopri come delegare completamente un sottodominio ad Adobe Campaign Standard.*
+* [Pannello di controllo Campaign: delega completa dei sottodomini (tutorial)](https://experienceleague.adobe.com/docs/campaign-classic-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html) - *Scopri come delegare completamente un sottodominio a Adobe Campaign Classic.*
+* [Pannello di controllo Campaign: delega completa dei sottodomini (tutorial)](https://experienceleague.adobe.com/docs/campaign-standard-learn/control-panel/subdomains-and-certificates/subdomain-delegation.html) - *Scopri come delegare completamente un sottodominio ad Adobe Campaign Standard.*
 
 ## Risorse aggiuntive
 
