@@ -8,12 +8,12 @@ team: ACS
 exl-id: 8a78abd3-afba-49a7-a2ae-8b2c75326749
 TQID: https://experienceleague.adobe.com/zM1boPuxPGJbjlSk1ncR7vTvrhe529sv-OCZwNTCHRE
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: b3b8a63f-51fc-40f6-a7d2-a31c5d49fb45
     internal-label: Configuration
@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 2374
+source-wordcount: '2377'
 ht-degree: 4%
-
 ---
-
 # Processo di richiesta del certificato SSL
 
 Dopo aver delegato un dominio ad Adobe per l&#39;invio di e-mail (vedi [Configurazione del nome di dominio](/help/additional-resources/ac-domain-name-setup.md)), Adobe creerà e utilizzerà alcuni sottodomini per funzioni specifiche.
@@ -164,10 +162,10 @@ In alternativa, è possibile utilizzare il comando *OpenSSL* in locale su un com
 Una volta fornito il file CSR, devi acquistare e generare un certificato SSL per i domini appropriati utilizzando il file CSR.
 
 * Il certificato SSL:
-   * deve essere in formato Apache PEM;
-   * non deve essere superiore a 2048 bit;
-   * deve essere firmata da un’autorità di certificazione (CA) valida;
-   * deve includere tutte le SAN (Subject Alternative Names) come indicato nel file CSR.
+  * deve essere in formato Apache PEM;
+  * non deve essere superiore a 2048 bit;
+  * deve essere firmata da un’autorità di certificazione (CA) valida;
+  * deve includere tutte le SAN (Subject Alternative Names) come indicato nel file CSR.
 * Se sono presenti uno o più certificati intermedi, devi fornire ad Adobe il certificato radice e tutti i certificati intermedi.
 * Puoi impostare qualsiasi periodo di validità del certificato, ma Adobe consiglia di sceglierlo per un periodo di tempo sufficiente (ad esempio, due anni).
 

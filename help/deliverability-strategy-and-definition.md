@@ -12,12 +12,12 @@ team: ACS
 exl-id: 5285eda9-5099-48d5-b150-ce2c376ee549
 TQID: https://experienceleague.adobe.com/0cwY27ArgkAVUOuF8aE4-qwaGpCq1dv-5S8mkdLQXhg
 product_v2:
-  - id: b27e5950-9033-45ac-9f86-eb22e567f615
-    internal-label: Marketo Engage
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
+  - id: b27e5950-9033-45ac-9f86-eb22e567f615
+    internal-label: Marketo Engage
 feature_v2:
   - id: a075b2c1-7748-4328-b7f6-343aa314616a
     internal-label: Campaigns
@@ -44,13 +44,11 @@ topic_v2:
     internal-label: Email marketing
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 75df8537199680e5f1fc4b98cefdb05220fee7bf
+source-git-commit: e42624dbef2c89b15908bc1cf2f590b6ca347447
 workflow-type: tm+mt
-source-wordcount: 855
+source-wordcount: '855'
 ht-degree: 100%
-
 ---
-
 # Strategia e definizione di recapitabilità
 
 La progettazione di campagne di e-mail marketing di successo si basa su una chiara comprensione degli obiettivi di marketing, che si tratti di iniziative di ricerca di potenziali clienti o di gestione delle relazioni con i clienti (Customer Relationship Management, CRM). Questo aiuta a determinare il target, cosa promuovere e quando l’estensione è ideale.
@@ -119,7 +117,7 @@ Ecco alcuni fattori importanti relativi al click rate:
 
 * Consegna e recapito dell’e-mail nella casella in entrata e apertura della stessa
 * CTA persuasivo
-   * Questa è l’azione primaria che deve essere ottenuta dal pubblico. Normalmente, si tratta di fare clic su un URL. Assicurati che sia facile e chiaro da trovare per l’utente.
+  * Questa è l’azione primaria che deve essere ottenuta dal pubblico. Normalmente, si tratta di fare clic su un URL. Assicurati che sia facile e chiaro da trovare per l’utente.
 * Rilevanza o valore del contenuto
 
 ### Passaggio 5: conversione
