@@ -58,9 +58,9 @@ La deduplicazione degli indirizzi protegge la reputazione del mittente e garanti
 
 **Adobe Campaign Classic**
 
-* [Attività Deduplica](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/targeting-activities/deduplication.html?lang=it)
+* [Attività Deduplica](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/targeting-activities/deduplication.html)
 * [Utilizzo della funzionalità di unione dell’attività Deduplicazione](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/use-cases/data-management/deduplication-merge.html?lang=it)
 
 **Adobe Campaign Standard**
 
-* [Deduplica di dati da un file importato](https://experienceleague.adobe.com/docs/campaign-standard/using/managing-processes-and-data/workflow-use-case/data-management/deduplicating-data-imported-file.html?lang=it)
+* [Deduplica di dati da un file importato](https://experienceleague.adobe.com/docs/campaign-standard/using/managing-processes-and-data/workflow-use-case/data-management/deduplicating-data-imported-file.html)
